@@ -4,7 +4,7 @@ As we are yet to build an installer for Pretzel, we require a small favour from 
 
 ## Installation Steps
 
-1. Grab the latest version from the [Downloads](https://github.com/Code52/pretzel/downloads) tab - or build the code from release yourself. We merge all the assemblies into a single binary - ```Pretzel.exe``` - you can ignore the additional data that VS generates.
+1. Grab the latest version from the [Downloads](http://teamcity.ginnivan.net/viewLog.html?buildId=5864&tab=artifacts&buildTypeId=bt52&guest=1) tab - or build the code from release yourself. We merge all the assemblies into a single binary - ```Pretzel.exe``` - you can ignore the additional data that VS generates.
 
 2. Copy the Pretzel.exe to a folder where you won't accidentally delete it - as I use ```D:\Code\```  for keeping track of all these tools, my current Pretzel version lives in ```D:\Code\Pretzel\```. Take a note of the directory you use here, as you need it for the next step.
 
