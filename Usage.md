@@ -1,4 +1,16 @@
+
 There are several ways Pretzel can be used, with corresponding commands
+
+### Create
+Usage: `pretzel create`
+Options: 
+
+* `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
+* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory. Non working at the moment.
+* `--withproject`. If presents includes a layout VS Solution, to give intellisence when editing razor layout files.
+* `--wiki`. If presents creates a wiki instead of a blog (razor template only).
+
+Create is for creating a site based on one of the available boilerplates. The default is the blog using liquid engine.
 
 ### Bake
 Usage: `pretzel bake`  
@@ -10,6 +22,6 @@ Bake is for a once-off generation of the site.
 Usage: `pretzel taste`  
 Options:   
 
-* `--port 5000`. Sets port to custom value
+* `--port 5000`. Sets port to custom value; Default: 8080.
 
 Taste is for testing a site locally using a browser - make a change, and Pretzel should detect the file changes and regenerate the site.
