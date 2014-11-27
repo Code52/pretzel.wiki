@@ -14,7 +14,12 @@ Create is for creating a site based on one of the available boilerplates. The de
 
 ### Bake
 Usage: `pretzel bake`  
-Options: TBD  
+Options:   
+
+* `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
+* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory. Non working at the moment.
+* `--drafts`. Add the posts in the drafts folder.
+
 
 Bake is for a once-off generation of the site.
 
@@ -22,6 +27,9 @@ Bake is for a once-off generation of the site.
 Usage: `pretzel taste`  
 Options:   
 
-* `--port 5000`. Sets port to custom value; Default: 8080.
+* `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
+* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory. Non working at the moment.
+* `--port 5000` or `--p 5000`. Sets port to custom value; Default: 8080.
+* `--nobrowser`. Do not launch a browser.
 
 Taste is for testing a site locally using a browser - make a change, and Pretzel should detect the file changes and regenerate the site.
