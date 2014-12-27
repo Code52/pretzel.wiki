@@ -19,6 +19,7 @@ Options:
 * `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
 * `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory to process.
 * `--drafts`. Add the posts in the drafts folder.
+* `--cleantarget`. Deletes the target repository (_site by default).
 
 
 Bake is for a once-off generation of the site.
@@ -31,5 +32,6 @@ Options:
 * `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory to process.
 * `--port 5000` or `--p 5000`. Sets port to custom value; Default: 8080.
 * `--nobrowser`. Do not launch a browser.
+* `--cleantarget`. Deletes the target repository (_site by default).
 
 Taste is for testing a site locally using a browser - make a change, and Pretzel should detect the file changes and regenerate the site.
