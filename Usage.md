@@ -6,7 +6,7 @@ Usage: `pretzel create`
 Options: 
 
 * `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
-* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory. Non working at the moment.
+* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory to process.
 * `--withproject`. If presents includes a layout VS Solution, to give intellisence when editing razor layout files.
 * `--wiki`. If presents creates a wiki instead of a blog (razor template only).
 
@@ -17,7 +17,7 @@ Usage: `pretzel bake`
 Options:   
 
 * `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
-* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory. Non working at the moment.
+* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory to process.
 * `--drafts`. Add the posts in the drafts folder.
 
 
@@ -28,7 +28,7 @@ Usage: `pretzel taste`
 Options:   
 
 * `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
-* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory. Non working at the moment.
+* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory to process.
 * `--port 5000` or `--p 5000`. Sets port to custom value; Default: 8080.
 * `--nobrowser`. Do not launch a browser.
 
