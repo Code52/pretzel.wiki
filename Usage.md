@@ -35,3 +35,14 @@ Options:
 * `--cleantarget`. Deletes the target repository (_site by default).
 
 Taste is for testing a site locally using a browser - make a change, and Pretzel should detect the file changes and regenerate the site.
+
+
+### Import
+User: `pretzel import`
+Options:
+
+* `--import=wordpress` or `--i=wordpress`. Defines the format of the file to import. Supported values are `wordpress` and `blogger`.
+* `--file=import.xml` or `--f=import.xml`. Defines the file to import.
+* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory to add the files.
+
+Import is for importing an existing blog to pretzel files.
