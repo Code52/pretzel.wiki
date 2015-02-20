@@ -2,7 +2,7 @@
 There are several ways Pretzel can be used, with corresponding commands
 
 ### Create
-Usage: `pretzel create [options]`
+Usage: `pretzel create [options]`  
 Options: 
 
 * `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
@@ -38,7 +38,7 @@ Taste is for testing a site locally using a browser - make a change, and Pretzel
 
 
 ### Import
-Usage: `pretzel import [options]`
+Usage: `pretzel import [options]`  
 Options:
 
 * `--import=wordpress` or `--i=wordpress`. Defines the format of the file to import. Supported values are `wordpress` and `blogger`.
