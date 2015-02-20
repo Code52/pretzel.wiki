@@ -2,7 +2,7 @@
 There are several ways Pretzel can be used, with corresponding commands
 
 ### Create
-Usage: `pretzel create`
+Usage: `pretzel create [options]`
 Options: 
 
 * `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
@@ -13,7 +13,7 @@ Options:
 Create is for creating a site based on one of the available boilerplates. The default is the blog using liquid engine.
 
 ### Bake
-Usage: `pretzel bake`  
+Usage: `pretzel bake [options]`  
 Options:   
 
 * `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
@@ -25,7 +25,7 @@ Options:
 Bake is for a once-off generation of the site.
 
 ### Taste
-Usage: `pretzel taste`  
+Usage: `pretzel taste [options]`  
 Options:   
 
 * `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
@@ -38,7 +38,7 @@ Taste is for testing a site locally using a browser - make a change, and Pretzel
 
 
 ### Import
-User: `pretzel import`
+Usage: `pretzel import [options]`
 Options:
 
 * `--import=wordpress` or `--i=wordpress`. Defines the format of the file to import. Supported values are `wordpress` and `blogger`.
@@ -46,3 +46,9 @@ Options:
 * `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory to add the files.
 
 Import is for importing an existing blog to pretzel files.
+
+
+### Hungry
+Usage: `pretzel hungry`
+
+For use only when hungry.
