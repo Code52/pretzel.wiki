@@ -6,7 +6,7 @@ Usage: `pretzel create [options]`
 Options: 
 
 * `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
-* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory to process.
+* `--source=c:\MySite` or `--s=c:\MySite`. Defines the path to site directory to process. (default ./)
 * `--withproject`. If presents includes a layout VS Solution, to give intellisence when editing razor layout files.
 * `--wiki`. If presents creates a wiki instead of a blog (razor template only).
 
@@ -17,7 +17,8 @@ Usage: `pretzel bake [options]`
 Options:   
 
 * `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
-* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory to process.
+* `--source=c:\MySite` or `--s=c:\MySite`. Defines the path to site directory to process. (default ./)
+* `--destination=c:\Mystite\_processedsite`. Defines the path to the processed site directory. (default _site)
 * `--drafts`. Add the posts in the drafts folder.
 * `--cleantarget`. Deletes the target repository (_site by default).
 
@@ -29,7 +30,8 @@ Usage: `pretzel taste [options]`
 Options:   
 
 * `--template=liquid` or `--t=liquid`. Defines the template engine to use. Only liquid and razor are supported. Default: liquid.
-* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory to process.
+* `--source=c:\MySite` or `--s=c:\MySite`. Defines the path to site directory to process. (default ./)
+* `--destination=c:\Mystite\_processedsite`. Defines the path to the processed site directory. (default _site)
 * `--port 5000` or `--p 5000`. Sets port to custom value; Default: 8080.
 * `--nobrowser`. Do not launch a browser.
 * `--cleantarget`. Deletes the target repository (_site by default).
@@ -43,7 +45,7 @@ Options:
 
 * `--import=wordpress` or `--i=wordpress`. Defines the format of the file to import. Supported values are `wordpress` and `blogger`.
 * `--file=import.xml` or `--f=import.xml`. Defines the file to import.
-* `--directory=c:\MySite` or `--d=c:\MySite`. Defines the path to site directory to add the files.
+* `--source=c:\MySite` or `--s=c:\MySite`. Defines the path to site directory to process. (default ./)
 
 Import is for importing an existing blog to pretzel files.
 
