@@ -49,6 +49,10 @@ Options:
 
 Import is for importing an existing blog to pretzel files.
 
+### Version
+Usage: `pretzel version`
+
+Displays the current pretzel version used.
 
 ### Hungry
 Usage: `pretzel hungry`
