@@ -1,4 +1,4 @@
-Razor is one of the supported template engine.
+Razor is one of the supported template engines.
 
 You have an example of the syntax on the default [index](https://github.com/Code52/pretzel/blob/master/src/Pretzel.Logic/Resources/Razor/Index.cshtml) page or on the [layout](https://github.com/Code52/pretzel/blob/master/src/Pretzel.Logic/Resources/Razor/Layout.cshtml).
 
