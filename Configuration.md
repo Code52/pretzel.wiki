@@ -6,7 +6,7 @@ pretzel:
 ```
 
 The engine used for managing the website is liquid in this example.
-
+## Exclude
 Exclude items from being included when (re)generating the site (bake and taste command)
 ```
 exclude:
