@@ -31,4 +31,4 @@ With four spaces:
 ```
 
 ### Highlighter
-By default Pretzel use [highlight.js](https://highlightjs.org/) but any highlighter supporting the `<pre><code>` html tag can be used (like [Prism](http://prismjs.com)): you just have to replace the highlight.js cs and js files by the chosen highlighter.
+By default Pretzel use [highlight.js](https://highlightjs.org/) but any highlighter supporting the `<pre><code>` html tag can be used (like [Prism](http://prismjs.com)): you just have to replace the highlight.js css and js files by the chosen highlighter.
