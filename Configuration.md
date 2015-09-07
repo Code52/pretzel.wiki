@@ -15,4 +15,4 @@ exclude:
   - taste.bat
   - Pretzel.exe
 ```
-Where the excluded file is part of the path of a file. So `- example` would not include any file that contains `example` in the file or folder name.
+Where the excluded file is the entire path of a file. So `- example.ext` would not include the root file that is named `example.ext`.
