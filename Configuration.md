@@ -20,4 +20,4 @@ Where the excluded file is the entire path of a file or a folder.
 
 Ignoring a file: `- example.ext` would not include the root file that is named `example.ext`. 
 
-Ignoring a folder: ```bootstrap\less\``` ignores all files in the folder ```bootstrap\less\```.
+Ignoring a folder: `- bootstrap\less\` ignores all files in the folder `bootstrap\less\`.
