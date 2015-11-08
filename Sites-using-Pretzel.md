@@ -1,0 +1,1 @@
+- [Laedit's Reading List](http://readinglist.laedit.net/) : [source](https://github.com/laedit/readinglist)
