@@ -5,3 +5,4 @@ List of existing plugins thanks to contributors:
  - [Image](https://github.com/k94ll13nn3/Pretzel.Image) by k94ll13nn3
  - [Footnote](https://github.com/k94ll13nn3/Pretzel.Footnote) by k94ll13nn3
  - [MarkdownDeepEngine](https://github.com/laedit/Pretzel.MarkdownDeep) by laedit
+ - [MarkdownIt](https://github.com/thoemmi/Pretzel.MarkdownIt) by thoemmi
