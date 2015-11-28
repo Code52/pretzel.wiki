@@ -1,2 +1,3 @@
 - [Create plugins](create-plugins)
+- [Install a plugin](install-plugin)
 - [Plugins list](plugins-list)
