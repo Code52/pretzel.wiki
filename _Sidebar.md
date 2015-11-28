@@ -10,6 +10,7 @@
 
 [Plugins](Plugins)
 - [Create plugins](create-plugins)
+- [Install a plugin](install-plugin)
 - [Plugins list](plugins-list)
 
 [Sites using Pretzel](Sites-using-Pretzel)  
