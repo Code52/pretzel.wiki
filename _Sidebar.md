@@ -8,5 +8,8 @@
 - [Permalinks](Permalinks)
 - [Syntax Highlighting](Syntax-Highlighting)
 
-[Plugins](Plugins)  
+[Plugins](Plugins)
+- [Create plugins](create-plugins)
+- [Plugins list](plugins-list)
+
 [Sites using Pretzel](Sites-using-Pretzel)  
