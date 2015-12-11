@@ -6,3 +6,4 @@ After that you have to implement one of the available interfaces:
 - ISiteEngine + SiteEngineInfoAttribute: new template engine
 - IFilter: new filter, usable in your pages
 - ITag: new tag / block, usable in your pages
+- IHaveCommandLineArgs: your plugins have his own command line arguments; [Exemple](https://github.com/Code52/pretzel/blob/master/src/Pretzel.Logic/Extensibility/Extensions/AzureHostSupport.cs)
