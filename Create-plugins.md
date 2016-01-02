@@ -7,3 +7,4 @@ After that you have to implement one of the available interfaces:
 - IFilter: new filter, usable in your pages
 - ITag: new tag / block, usable in your pages
 - [IHaveCommandLineArgs](https://github.com/Code52/pretzel/blob/master/src/Pretzel.Logic/Extensibility/IHaveCommandLineArgs.cs): your plugins have his own command line arguments; [Example](https://github.com/Code52/pretzel/blob/master/src/Pretzel.Logic/Extensibility/Extensions/AzureHostSupport.cs)
+- IBeforeProcessingTransform: allow to add modify posts and pages before processing
