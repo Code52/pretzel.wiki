@@ -1,1 +1,2 @@
+- [Laedit's blog](http://laedit.net/) : [source](https://github.com/laedit/laedit.net)
 - [Laedit's Reading List](http://readinglist.laedit.net/) : [source](https://github.com/laedit/readinglist)
