@@ -7,3 +7,5 @@ List of existing plugins thanks to contributors:
  - [MarkdownDeepEngine](https://github.com/laedit/Pretzel.MarkdownDeep) by laedit
  - [MarkdownIt](https://github.com/thoemmi/Pretzel.MarkdownIt) by thoemmi
  - [Tags/Categories](https://github.com/k94ll13nn3/Pretzel.Categories) by k94ll13nn3
+ - [MultipartPost](https://github.com/k94ll13nn3/Pretzel.MultipartPost) by k94ll13nn3
+ - [IncludeExtras](https://github.com/k94ll13nn3/Pretzel.IncludeExtras) by k94ll13nn3
