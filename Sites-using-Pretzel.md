@@ -1,3 +1,4 @@
 - [Laedit's blog](http://laedit.net/) : [source](https://github.com/laedit/laedit.net)
 - [Laedit's Reading List](http://readinglist.laedit.net/) : [source](https://github.com/laedit/readinglist)
 - [NNX addin](https://nnx-addin.org/) : [source](https://github.com/ikhramts/NNX.Website)
+- [Thomas Freudenberg blog](http://thomasfreudenberg.com/) : [source](https://github.com/thoemmi/thomasfreudenberg.com)
