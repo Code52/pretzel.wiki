@@ -11,3 +11,4 @@ List of existing plugins thanks to contributors:
  - [IncludeExtras](https://github.com/k94ll13nn3/Pretzel.IncludeExtras) by k94ll13nn3
  - [MarkdigEngine](https://github.com/laedit/Pretzel.Markdig) by laedit
  - [Embed](https://github.com/sergeyzwezdin/Pretzel.Embed) by sergeyzwezdin
+ - [Picture](https://github.com/sergeyzwezdin/Pretzel.Picture) by sergeyzwezdin
