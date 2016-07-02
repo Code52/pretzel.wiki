@@ -12,3 +12,4 @@ List of existing plugins thanks to contributors:
  - [MarkdigEngine](https://github.com/laedit/Pretzel.Markdig) by laedit
  - [Embed](https://github.com/sergeyzwezdin/Pretzel.Embed) by sergeyzwezdin
  - [Picture](https://github.com/sergeyzwezdin/Pretzel.Picture) by sergeyzwezdin
+ - [PrettyDateTime](https://github.com/sergeyzwezdin/Pretzel.PrettyDateTime) by sergeyzwezdin
