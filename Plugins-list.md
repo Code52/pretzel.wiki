@@ -13,3 +13,4 @@ List of existing plugins thanks to contributors:
  - [Embed](https://github.com/sergeyzwezdin/Pretzel.Embed) by sergeyzwezdin
  - [Picture](https://github.com/sergeyzwezdin/Pretzel.Picture) by sergeyzwezdin
  - [PrettyDateTime](https://github.com/sergeyzwezdin/Pretzel.PrettyDateTime) by sergeyzwezdin
+ - [SimilarPosts](https://github.com/sergeyzwezdin/Pretzel.SimilarPosts) by sergeyzwezdin
