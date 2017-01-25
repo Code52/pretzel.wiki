@@ -14,3 +14,6 @@ List of existing plugins thanks to contributors:
  - [Picture](https://github.com/sergeyzwezdin/Pretzel.Picture) by sergeyzwezdin
  - [PrettyDateTime](https://github.com/sergeyzwezdin/Pretzel.PrettyDateTime) by sergeyzwezdin
  - [SimilarPosts](https://github.com/sergeyzwezdin/Pretzel.SimilarPosts) by sergeyzwezdin
+ - [SetCulture](https://github.com/dario-l/Pretzel.Culture) by dario-l
+ - [Sass](https://github.com/danice/Pretzel.Sass) by danice
+ - [Tipue Search](https://github.com/elacy/Pretzel.Tipue) by elacy
