@@ -2,3 +2,5 @@
 - [Laedit's Reading List](http://readinglist.laedit.net/) : [source](https://github.com/laedit/readinglist)
 - [NNX addin](https://nnx-addin.org/) : [source](https://github.com/ikhramts/NNX.Website)
 - [Thomas Freudenberg blog](http://thomasfreudenberg.com/) : [source](https://github.com/thoemmi/thomasfreudenberg.com)
+- [xforever1313's Blog](https://www.shendrick.net) : [source](https://github.com/xforever1313/shendrick.net)
+- [Meditation Enthusiasts Sites](https://sites.meditationenthusiasts.org/) : [source](https://github.com/MeditationEnthusiasts/sites)
