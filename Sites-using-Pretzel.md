@@ -6,3 +6,4 @@
 - [Meditation Enthusiasts Sites](https://sites.meditationenthusiasts.org/) : [source](https://github.com/MeditationEnthusiasts/sites)
 - [Devon Burriss' Blog](http://devonburriss.me/pretezel-blog-appveyor-deployment/) : [source](https://github.com/dburriss/dburriss.github.io)
 - [Manuel Grundner's Blog](http://blog.delegate.at/) : [source](https://github.com/biohazard999/Scissors.Blog)
+- [Juergen Gutsch's Blog - ASP.NET Hacker](https://asp.net-hacker.rocks/) : [source](https://github.com/JuergenGutsch/blog)
