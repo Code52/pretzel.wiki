@@ -1,3 +1,6 @@
+Essentially, we moved from `System.ComponentModel.Composition` to `System.Composition` v1.2.0.
+We are targeting net451 & netstandard2.0 for now and we plan to go net462 to reduce the effort.
+
 All extensions must have the explicit `Export` attribute and not just inherit from the interface.
 Example:
 ``` cs
@@ -6,6 +9,6 @@ Example:
 public class AzureHostSupport : IAdditionalIngredient, IHaveCommandLineArgs
 ```
 
-`ISiteEnginInfo` and `ICommandInfo` doesn't exists anymore, you just have to use the corresponding attributes `SitenEnginInfoAttribute` and `CommandInfoAttribute`.
+`ISiteEnginInfo` and `ICommandInfo` doesn't exist anymore, you just have to use the corresponding attributes `SitenEnginInfoAttribute` and `CommandInfoAttribute`.
 
 ScriptCs isn't working anymore (but will be replaced).
