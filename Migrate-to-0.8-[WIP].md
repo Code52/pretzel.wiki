@@ -1,5 +1,5 @@
 Essentially, we moved from `System.ComponentModel.Composition` to `System.Composition` v1.2.0.
-We are targeting net451 & netstandard2.0 for now and we plan to go net462 to reduce the effort.
+We are targeting net451 & netstandard2.0 for now and we plan to go net462 to reduce the effort, so you should multi-target as well or at least target netstandard2.0.
 
 All extensions must have the explicit `Export` attribute and not just inherit from the interface.
 Example:
