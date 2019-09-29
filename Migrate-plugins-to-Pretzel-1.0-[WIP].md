@@ -11,4 +11,10 @@ public class AzureHostSupport : IAdditionalIngredient, IHaveCommandLineArgs
 
 `ISiteEnginInfo` and `ICommandInfo` doesn't exist anymore, you just have to use the corresponding attributes `SitenEnginInfoAttribute` and `CommandInfoAttribute`.
 
+### script plugin
+
 ScriptCs isn't working anymore (but will be replaced).
+
+### command line plugins
+
+See [#347](https://github.com/Code52/pretzel/pull/347) for details.
