@@ -18,3 +18,5 @@ ScriptCs isn't working anymore (but will be replaced).
 ### command line plugins
 
 See [#347](https://github.com/Code52/pretzel/pull/347) for details.
+
+Parameters.Path have been replaced by Parameters.Source.
